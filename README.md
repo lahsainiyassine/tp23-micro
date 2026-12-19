@@ -10,8 +10,14 @@ Architecture migrée depuis Eureka vers Consul (`http://localhost:8500`) :
 2. Démarrer `Client`, `Voiture`, `Gateway` via `./mvnw spring-boot:run`
 3. Vérifier l'enregistrement des 3 services dans Consul UI (`passing`).
 
-## Capture d'écran d'exécution
 
-Commande exécutée : `.\mvnw.cmd test (Client, Gateway, Voiture)`
+## Captures d'écran d'exécution
 
-![Capture d'exécution - tp23-micro](screenshots/execution.png)
+### 1. Configuration Consul Discovery & API Gateway
+![Configuration Consul Discovery & API Gateway](screenshots/01-architecture-consul-gateway.png)
+
+### 2. Validation des services Docker Compose (`docker compose config --services`)
+![Validation des services Docker Compose (`docker compose config --services`)](screenshots/02-validation-docker-compose.png)
+
+### 3. Tests unitaires et d'intégration des services
+![Tests unitaires et d'intégration des services](screenshots/03-tests-services.png)
